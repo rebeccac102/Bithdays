@@ -1,0 +1,20 @@
+//
+//  Friend.swift
+//  Bithdays
+//
+//  Created by Scholar on 8/8/25.
+//
+
+import Foundation
+
+//adding name and birthday
+class Friend {
+    var name: String
+    var birthday: Date
+    
+    init(name: String, birthday: Date) {
+        self.name = name
+        self.birthday = birthday
+    }
+    
+}
